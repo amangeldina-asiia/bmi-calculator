@@ -1,0 +1,133 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9e1d5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+
+.container {
+    background: #f8f5ef;
+    padding: 40px;
+    border-radius: 18px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 10px 30px rgba(55, 43, 32, 0.12);
+}
+
+
+h1 {
+    text-align: center;
+    color: #3d3329;
+    font-size: 28px;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+p {
+    text-align: center;
+    color: #817568;
+    line-height: 1.5;
+}
+
+
+label {
+    display: block;
+    margin-top: 22px;
+    margin-bottom: 8px;
+    color: #514438;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    background: #ffffff;
+    border: 1px solid #d8cbbb;
+    border-radius: 9px;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #78624e;
+}
+
+
+button,
+.back-button {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin-top: 28px;
+    background: #514438;
+    color: #ffffff;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover,
+.back-button:hover {
+    background: #352b23;
+}
+
+
+.result-container {
+    text-align: center;
+}
+
+.result-box {
+    padding: 25px;
+    margin-top: 25px;
+     border-radius: 12px;
+    background: #e9e1d5;
+    color: #3d3329;
+}
+
+.result-box h2 {
+    font-size: 48px;
+    margin: 10px 0;
+    color: #352b23;
+}
+
+.result-label {
+    font-weight: bold;
+    margin: 0;
+    color: #514438;
+}
+
+.category {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 0;
+    color: #514438;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .result-box h2 {
+        font-size: 40px;
+    }
+}
